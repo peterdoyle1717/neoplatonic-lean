@@ -1,0 +1,25 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "0.1.0",
+  "title": "Neoplatonic solids in Lean",
+  "creators": [
+    {
+      "name": "Doyle, Peter G.",
+      "orcid": "0000-0002-1279-6523"
+    }
+  ],
+  "description": "<p>A 6-net is a triangulation of the sphere in which at most six edges meet at each vertex. This Lean archive proves that every 6-net has an embedded equilateral ideal realization in hyperbolic space. For a prime 6-net, the realization given by the proof is strictly convex. The archive also proves that on each prime 6-net, sufficiently large common scalings of any positive radius assignment give a continuous branch of strictly convex realizations with edge lengths equal to sums of radii. The branch tends to an ideal realization in rescaled coordinates and is locally unique modulo congruence.</p><p>Thanks to the Lean and Mathlib contributors, to Claude, GPT, DeepSeek, and GLM for contributions to the research, and to Anthropic and OpenAI for supporting the research program.</p>",
+  "keywords": [
+    "Lean 4",
+    "formalization",
+    "ideal polyhedra",
+    "hyperbolic geometry",
+    "neoplatonic solids"
+  ],
+  "references": [
+    "Peter Doyle and Matthew Ellison. Neoplatonic solids. arXiv (2026). DOI 10.48550/arXiv.2607.26363.",
+    "Igor Rivin. A characterization of ideal polyhedra in hyperbolic 3-space. Ann. of Math. 143 (1996), 51–70. DOI 10.2307/2118652."
+  ]
+}

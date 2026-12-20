@@ -1,5 +1,7 @@
 # Neoplatonic solids in Lean
 
+[Zenodo archive (v0.1.0, DOI 10.5281/zenodo.25437183)](https://doi.org/10.5281/zenodo.25437183)
+
 A **6-net** is a triangulation of the sphere in which at most six edges meet at each vertex. We prove in Lean that every 6-net admits an embedded realization by ideal triangles in hyperbolic space. The vertices lie at infinity, and one can choose a horosphere at each vertex so that the truncated edges all have the same length. For a prime net, meaning every three-edge cycle bounds a face, the realization given by the proof is strictly convex.
 
 We also prove a finite-radius result for prime 6-nets. Assign a positive radius to each vertex and prescribe each edge length as the sum of its endpoint radii. Scaling all radii by a sufficiently large common factor gives a continuous branch of strictly convex hyperbolic realizations. After rescaling their hyperboloid coordinates, they approach an ideal realization. At each sufficiently large scale the branch is unique up to congruence among realizations in a fixed neighborhood of that limit. General finite-radius existence and uniqueness and their Euclidean counterparts remain open in this formalization.
